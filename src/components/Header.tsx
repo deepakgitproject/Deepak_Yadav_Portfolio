@@ -107,7 +107,7 @@ export default function Header() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://drive.google.com/file/d/1RjUNMxsz1678Aph0hsjJZ2Ttjzv4d-fE/view?usp=sharing"
+              href="https://drive.google.com/file/d/1jBHjpG0BrjIlyzKhjl6LGwG72_fLOW6t/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="cursor-target hidden items-center gap-2 border border-[var(--line-strong)] px-3.5 py-2 font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--paper)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)] sm:flex"
@@ -180,7 +180,7 @@ export default function Header() {
                 transition={{ delay: 0.36 }}
               >
                 <a
-                  href="https://drive.google.com/file/d/1RjUNMxsz1678Aph0hsjJZ2Ttjzv4d-fE/view?usp=sharing"
+                  href="https://drive.google.com/file/d/1jBHjpG0BrjIlyzKhjl6LGwG72_fLOW6t/view?usp=sharing"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setOpen(false)}
