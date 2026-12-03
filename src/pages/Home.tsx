@@ -5,6 +5,7 @@ import { Github, Linkedin } from '../components/BrandIcons'
 import ProjectVisual from '../components/ProjectVisual'
 import Reveal from '../components/Reveal'
 import SectionHeading from '../components/SectionHeading'
+import TechText from '../components/TechText'
 import usePageMeta from '../hooks/usePageMeta'
 import { featuredProjects } from '../data/projects'
 import { aboutParagraphs, focusAreas, homeIntro, philosophy, profile } from '../data/site'
@@ -68,24 +69,29 @@ export default function Home() {
               <span className="mono-label hidden sm:inline">AI · Software · Cloud</span>
             </motion.div>
 
-            <h1 className="display-xl text-[var(--paper)]">
-              <motion.span
-                className="block"
-                initial={reduceMotion ? false : { opacity: 0, y: 28 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
-              >
-                DEEPAK
-              </motion.span>
-              <motion.span
-                className="block"
-                initial={reduceMotion ? false : { opacity: 0, y: 28 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-              >
-                YADAV<span className="accent">.</span>
-              </motion.span>
-            </h1>
+            <motion.div
+              initial={reduceMotion ? false : { opacity: 0, y: 28 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
+              style={{ width: '100%', height: '200px', position: 'relative' }}
+            >
+              <TechText
+                text="Deepak Yadav"
+                fontWeight={700}
+                fontSize={120}
+                reveal="letter"
+                dashLength={4}
+                dashGap={2}
+                specks={15}
+                intro="none"
+                introDuration={2}
+                clickKick
+                guides={false}
+                align="left"
+                color="#ffffff"
+                accentColor="#ffffff"
+              />
+            </motion.div>
 
             <motion.div
               initial={reduceMotion ? false : { opacity: 0 }}
@@ -154,7 +160,7 @@ export default function Home() {
                   ['Focus', 'Agentic AI · Backend · Cloud'],
                   ['Education', 'B.Tech CSE, LPU'],
                   ['Graduation', profile.graduation],
-                  ['Base', 'Etawah, Uttar Pradesh'],
+                  ['Base', 'Noida, Uttar Pradesh'],
                   ['Status', 'Building & learning'],
                 ].map(([label, value]) => (
                   <div key={label} className="contents">

@@ -57,7 +57,7 @@ export default function About() {
           </p>
         }
         meta={[
-          { label: 'Base', value: 'Etawah, Uttar Pradesh' },
+          { label: 'Base', value: 'Noida, Uttar Pradesh' },
           { label: 'Education', value: 'B.Tech CSE, LPU' },
           { label: 'Graduation', value: 'May 2026' },
           { label: 'Current', value: 'Forward Deployed Engineer' },

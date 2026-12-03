@@ -190,7 +190,7 @@ export default function Header() {
                   View résumé <ArrowUpRight size={14} />
                 </a>
                 <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--faint)]">
-                  Etawah, Uttar Pradesh · India
+                  Noida, Uttar Pradesh · India
                 </p>
               </motion.div>
             </nav>

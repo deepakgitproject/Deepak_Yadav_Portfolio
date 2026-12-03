@@ -3,7 +3,7 @@ export const profile = {
   shortName: 'Deepak',
   role: 'Forward Deployed Engineer',
   specialty: 'AI Engineer · Agentic AI · Software Engineering · Cloud & DevOps',
-  location: 'Etawah, Uttar Pradesh, India',
+  location: 'Noida, Uttar Pradesh, India',
   education: 'B.Tech, Computer Science and Engineering',
   university: 'Lovely Professional University (LPU)',
   graduation: 'May 2026',
