@@ -636,13 +636,9 @@ a[href],
 }
 
 @media print {
-  @page {
-    margin: 14mm;
-  }
   body {
     background: #fff;
     color: #111;
-    font-size: 11pt;
   }
   body::before {
     display: none;
@@ -653,59 +649,5 @@ a[href],
   .no-print,
   .skip-link {
     display: none !important;
-  }
-  .page-shell {
-    max-width: 100% !important;
-    padding-inline: 0 !important;
-  }
-  .resume-print-wrap {
-    padding-block: 0 !important;
-  }
-  .resume-sheet {
-    background: #fff !important;
-    border: 0 !important;
-    padding: 0 !important;
-    max-width: 100% !important;
-  }
-  .resume-sheet * {
-    color: #111 !important;
-    border-color: #ccc !important;
-    background: transparent !important;
-    box-shadow: none !important;
-  }
-  .resume-sheet a {
-    text-decoration: none !important;
-  }
-  .resume-sheet .accent,
-  .resume-sheet .text-\[var\(--accent\)\] {
-    color: #3d5c00 !important;
-  }
-  .resume-sheet section {
-    break-inside: auto;
-  }
-  .resume-sheet .resume-block {
-    margin-top: 0 !important;
-  }
-  .resume-sheet .resume-block + .resume-block {
-    margin-top: 12px !important;
-  }
-  .resume-sheet .resume-entry {
-    break-inside: avoid;
-  }
-  .resume-sheet > div {
-    margin-top: 20px !important;
-  }
-  .resume-sheet header {
-    padding-bottom: 14px !important;
-    break-after: avoid;
-  }
-  .resume-sheet footer {
-    margin-top: 12px !important;
-    padding-top: 8px !important;
-  }
-  .resume-sheet h2,
-  .resume-sheet h3,
-  .resume-sheet h4 {
-    break-after: avoid;
   }
 }
