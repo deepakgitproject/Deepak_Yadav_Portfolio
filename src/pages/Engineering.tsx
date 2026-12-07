@@ -41,7 +41,7 @@ export default function Engineering() {
         }
         intro={
           <p>
-            Architecture is not complete until it runs somewhere. I have worked through cloud deployment labs, container
+            Architecture is not complete until it runs somewhere. I have worked through cloud deployment, container
             workflows, CI/CD fundamentals, and local model runtimes — enough to understand the operational shape of the
             systems I build.
           </p>
